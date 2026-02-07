@@ -1,0 +1,26 @@
+{
+  "name": "todo-fullstack-app",
+  "version": "1.0.0",
+  "description": "Fullstack Todo Application with React frontend and Node.js backend",
+  "scripts": {
+    "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
+    "dev:backend": "cd todo-backend && npm run dev",
+    "dev:frontend": "cd todo-frontend && npm run dev",
+    "install:all": "npm install && cd todo-backend && npm install && cd ../todo-frontend && npm install"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": [
+    "todo",
+    "react",
+    "nodejs",
+    "postgresql",
+    "fullstack"
+  ],
+  "author": "Todo App Developer",
+  "license": "MIT",
+  "dependencies": {
+    "axios": "^1.13.4"
+  }
+}
